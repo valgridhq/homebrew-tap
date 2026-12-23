@@ -8,22 +8,22 @@ class Vg < Formula
   on_macos do
     on_arm do
       url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.138/vg_0.18.138_darwin_arm64"
-      sha256 "4fe1b80a4c6079f6b184d2d2945b583544ab75310fa27c8b978c89bbb445ed99"
+      sha256 "3a7999bb72cb81b6c4b93a491f01dbc4972af8a7bfe043857ec1af877468df0e"
     end
     on_intel do
       url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.138/vg_0.18.138_darwin_amd64"
-      sha256 "364b46b2c01b35ae5313d528b0bbe17e12c9803e31a1b061f9cac38b6d054682"
+      sha256 "41589be47aec0a462e3fadd5950cc9f76772682b7ec39f3e0b581a403063f572"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.138/vg_0.18.138_linux_arm64"
-      sha256 "a9b8e63077a829ebe81c6138e54fa0ce8eced25abe97be3a0ea29e532b4dcc76"
+      sha256 "20c742206b62d6d6d7f3b8dece23e434c7458bb01780046aa3d4cb609bd62928"
     end
     on_intel do
       url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.138/vg_0.18.138_linux_amd64"
-      sha256 "625f4194f21d932a58ec9f884f67109ce8944dded81653ea58dce62d76fcc021"
+      sha256 "c73dd0449d88ce05024cac2cc316826b61ef5879eb560fb9c3fdafabc7e503ea"
     end
   end
 
