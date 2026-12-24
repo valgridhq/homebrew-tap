@@ -2,28 +2,28 @@
 class Vg < Formula
   desc "Command-line tool for Valgrid managed internal DNS"
   homepage "https://valgrid.io"
-  version "0.18.167"
+  version "0.18.171"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.167/vg_0.18.167_darwin_arm64"
-      sha256 "7721c061f0e3dbdcd9d2c3b226b39ed66c26044f632a5fa1efb7baefec018d5b"
+      url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.171/vg_0.18.171_darwin_arm64"
+      sha256 "ba081db19ea434346121e4226d0a65f26f5be7ac67e1ab4f64a597a2c798a349"
     end
     on_intel do
-      url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.167/vg_0.18.167_darwin_amd64"
-      sha256 "6020647b745ea25062f1907bf0658bcf5587bd1c587fcfee74b689b16acec55d"
+      url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.171/vg_0.18.171_darwin_amd64"
+      sha256 "35ea624cc9640eedd7aae2314f02191cec6f2c9b927a1e7316202f59b8038b23"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.167/vg_0.18.167_linux_arm64"
-      sha256 "895e85632c3c1770eae05714980eec156d09190bb043068a41a97dce28e203fa"
+      url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.171/vg_0.18.171_linux_arm64"
+      sha256 "482e7da0646cddb8643c1992e06b440d4295dd3da778a42600decbea2c8f5f90"
     end
     on_intel do
-      url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.167/vg_0.18.167_linux_amd64"
-      sha256 "e78bf8235ef623999e1795dadbf1a1bb32b4c635aa409d5c13ec54ee88ab4052"
+      url "https://github.com/valgridhq/homebrew-tap/releases/download/v0.18.171/vg_0.18.171_linux_amd64"
+      sha256 "5e9ebcfd152fb85d4dc1c316f5acdbd0528209b1c3004b14ac25e294f6c5f063"
     end
   end
 
